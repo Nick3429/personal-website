@@ -79,6 +79,7 @@ const Certifications = () => {
                 <button
                     className={`filter-btn ${activeFilter === 'all' ? 'active' : ''}`}
                     data-filter="all"
+                    aria-pressed={activeFilter === 'all'}
                     onClick={() => setActiveFilter('all')}
                 >
                     All
@@ -86,6 +87,7 @@ const Certifications = () => {
                 <button
                     className={`filter-btn ${activeFilter ==='microsoft' ? 'active' : ''}`}
                     data-filter="microsoft"
+                    aria-pressed={activeFilter === 'microsoft'}
                     onClick={() => setActiveFilter('microsoft')}
                 >
                     Microsoft
@@ -93,6 +95,7 @@ const Certifications = () => {
                 <button
                     className={`filter-btn ${activeFilter ==='databricks' ? 'active' : ''}`}
                     data-filter="databricks"
+                    aria-pressed={activeFilter === 'databricks'}
                     onClick={() => setActiveFilter('databricks')}
                 >
                     Databricks
@@ -100,6 +103,7 @@ const Certifications = () => {
                 <button
                     className={`filter-btn ${activeFilter ==='openai' ? 'active' : ''}`}
                     data-filter="openai"
+                    aria-pressed={activeFilter === 'openai'}
                     onClick={() => setActiveFilter('openai')}
                 >
                     OpenAI
