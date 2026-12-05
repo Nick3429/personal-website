@@ -151,7 +151,6 @@ const Experience = () => {
                             transitionDelay: `${index * 0.12}s`
                         }}
                     >
-                        <span className="road-dot" />
                         <button
                             type="button"
                             className={`road-label road-label-${stop.side}`}

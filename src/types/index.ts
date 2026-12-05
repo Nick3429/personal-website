@@ -18,7 +18,16 @@ export interface Project {
     title: string;
     description: string;
     technologies: string[];
-    link: string;
+    /** Omit while the project is still being built (no Visit button is shown) */
+    link?: string;
+    /** Shows a "Coming Soon" sticker on the card */
+    inProgress?: boolean;
+    /** A file visitors can download from the card (e.g. a preview GIF) */
+    download?: {
+        url: string;
+        fileName: string;
+        label: string;
+    };
 }
 
 export interface Experience {
